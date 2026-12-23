@@ -1,0 +1,6 @@
+{
+  "name": "CBT Samigaluh — Asesmen Berbasis Web",
+  "description": "Aplikasi CBT asesmen berbasis web SMP Negeri 2 Samigaluh dengan generator soal AI, bank soal otomatis semua mata pelajaran, pengacakan soal, layar ujian terkunci, timer otomatis, analisis nilai real-time, serta pelaporan Google Drive dan Gmail.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
